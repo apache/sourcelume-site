@@ -96,5 +96,6 @@ graph TD
 | [Registry](registry.html) | The reference registry for provenance records |
 | [Tooling](tooling.html) | Build-system plugins for generating, validating, and publishing records |
 | [Sample](sample.html) | An end-to-end training sample with full provenance |
+| [Articles](articles.html) | Articles, blog posts, and talks about Apache Sourcelume |
 | [Get involved](get-involved.html) | Mailing list, chat, and how to contribute |
 | [FAQ](faq.html) | Short answers to common questions |
